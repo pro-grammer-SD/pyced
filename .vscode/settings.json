@@ -1,0 +1,4 @@
+{
+  "terminal.integrated.cwd": "${workspaceFolder}/venv/components",
+  "rust-analyzer.checkOnSave": true
+}
