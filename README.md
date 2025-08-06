@@ -58,7 +58,7 @@ app.run()
 
 ## 🧱 Components
 
-### `PyApp(title, size, icon_path)`
+### `PyApp(title, resizable, size, theme, icon_path)`
 
 Creates the main application window.
 
