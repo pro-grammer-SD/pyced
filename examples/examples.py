@@ -5,7 +5,7 @@ os.chdir(current_dir)
 
 from components import PyApp, Text, Button, Input, WidgetWrapper
 
-app = PyApp("My App", (800, 600), "icon.png")
+app = PyApp("My App", (800, 600), False, "icon.png")
 
 input_field = Input("Enter your name", False)
 input_cb_id = app.add_callback(lambda: print("Input changed!"))
